@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 26.218.154.149
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1762251623705
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1762258918504
+  login: 1762255965986
+money: '0'
+last-account-name: souffle_chan
+logoutlocation:
+  world: d13e103d-bdf3-4dd2-a3b9-8392337c9a24
+  world-name: world
+  x: 5.222863116812819
+  y: 83.0
+  z: 61.990114832922664
+  yaw: 126.91545104980469
+  pitch: 80.54988098144531
+lastlocation:
+  world: d13e103d-bdf3-4dd2-a3b9-8392337c9a24
+  world-name: world
+  x: 264.56280959911714
+  y: 63.0
+  z: 137.83171098814077
+  yaw: 24.76800537109375
+  pitch: 61.2002067565918
